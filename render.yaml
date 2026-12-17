@@ -1,0 +1,18 @@
+# Render Blueprint for the FormReady form backend.
+# IMPORTANT: RESEND_API_KEY has sync: false and NO value here on purpose.
+# Nikker sets the real key in the Render dashboard himself; a placeholder
+# value in this file would overwrite it on Blueprint sync (that exact thing
+# broke Character Call AI on 2026-12-12).
+services:
+  - type: web
+    name: formready-backend
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node server.js
+    healthCheckPath: /health
+    envVars:
+      - key: RESEND_API_KEY
+        sync: false
+      - key: TO_EMAIL
+        value: gaspiracymedia@protonmail.com
