@@ -16,3 +16,5 @@ services:
         sync: false
       - key: TO_EMAIL
         value: gaspiracymedia@protonmail.com
+      - key: FREQUENCY_TO_EMAIL
+        value: gaspiracymedia@protonmail.com
